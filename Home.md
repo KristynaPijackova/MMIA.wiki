@@ -8,7 +8,12 @@ Let's keep the useful stuff in one place to get me through the class :upside_dow
 
 ## Lessons Summary
 
-* tbd
+**Labs1**
+
+> Get to know the hardware NUCLEO-F030R8 and with STM32CubeIDE software.
+
+> Blink a LED on the desk.
+
 
 ## Useful Links
 
